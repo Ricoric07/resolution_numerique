@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1741722258 source:c:\users\cocol\onedrive\documents\deuxieme année\semestre 3\algorithmiques numériques\resolution_numerique\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<locale.h>
+
